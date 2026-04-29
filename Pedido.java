@@ -9,9 +9,9 @@ import java.util.ArrayList;
  *
  * @author Cosmo 2
  */
-// Commit 2: Implementación de lógica de agregado y cálculo de total
+
 public class Pedido {
-    private int Pedido;
+    private int idPedido;
     private ArrayList<Plato> listaPlatos;
 
     public Pedido(int idPedido) {
