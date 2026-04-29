@@ -15,7 +15,7 @@ public class Pedido {
     private ArrayList<Plato> listaPlatos;
 
     public Pedido(int idPedido) {
-        this.Pedido = idPedido;
+        this.idPedido = idPedido;
         listaPlatos = new ArrayList<>();
     }
 
